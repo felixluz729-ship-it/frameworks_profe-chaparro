@@ -1,0 +1,36 @@
+
+
+body {
+    
+    margin: 0;
+    font-family: sans-serif;
+    background-color: rgb(95, 188, 216);
+    color:aliceblue
+}
+
+/* Fondo del menú */
+nav {
+    background: #3a8e9c;
+}
+
+/* Contenedor de la lista */
+ul {
+    display: flex;       /* Pone los links en fila */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Estilo de los links */
+li a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+/* Cambio de color al pasar el mouse */
+li a:hover {
+    background: #527072;
+}
+
